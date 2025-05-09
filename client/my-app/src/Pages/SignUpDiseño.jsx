@@ -58,12 +58,12 @@ return (
 
             <div className='LoginContainer'>
                 <form className='FormsContainer' onSubmit={handleSubmit}>
-                    <h2 style={{margin: 0}}>¡Bienvenido a StudySphere!</h2>
-                    <h5 style={{margin: 0}}>Ingresa tus datos para registrarte en la mejor plataforma de quizzes</h5>
+                    <h2 style={{margin: 0}}>¡Welcome to StudySphere!</h2>
+                    <h5 style={{margin: 0}}>Type in your information to get started in the best quizzes platform!</h5>
                 {/* Forms e inputs */}
                     <div className='titleIconContainer'>
-                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Nombre</h3>
-                        <i className="fa-solid fa-user" style={{marginBottom: 7}}></i>
+                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Name</h3>
+                        <i className="fas fa-solid fa-user" style={{marginBottom: 7}}></i>
                     </div>
                         <input className='ovalInput'
                         type='text'
@@ -71,8 +71,8 @@ return (
                         onChange={(e) => setName(e.target.value)}/>
 
                     <div className='titleIconContainer'>
-                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Correo electrónico</h3>
-                        <i className="fa-solid fa-envelope" style={{marginBottom: 7}}></i>
+                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Email</h3>
+                        <i className="fas fa-solid fa-envelope" style={{marginBottom: 7}}></i>
                     </div>
                         <input className='ovalInput'
                         type='email'
@@ -80,8 +80,8 @@ return (
                         onChange={(e) => setEmail(e.target.value)}/
                         >
                     <div className='titleIconContainer'>
-                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Contraseña</h3>
-                        <i className="fa-solid fa-lock" style={{marginBottom: 7}}></i>
+                        <h3 style={{marginBottom: 0, marginTop: 30, marginRight: 10}}>Password</h3>
+                        <i className="fas fa-solid fa-lock" style={{marginBottom: 7}}></i>
                     </div>
                         <input className='ovalInput'
                         type='password'
@@ -95,14 +95,14 @@ return (
                                     <input className="form-check-input" type="checkbox"
                                     checked={isTeacher}
                                     onChange={(e) => setIsTeacher(e.target.checked)}/>
-                                    Soy Maestro
+                                    I'm a Teacher
                                 </label>
                             </div>
 
                             <div className="form-check">
                             <label className="form-check-label" htmlFor="flexCheckDefault">
                                 <input className="form-check-input" type="checkbox" value="" id="flexCheckDefault"/>
-                                Acepto <t style={{cursor: 'pointer', color: 'blue', textDecoration: 'underline'}}>términos y condiciones</t>
+                                I accept <t style={{cursor: 'pointer', color: 'blue', textDecoration: 'underline'}}>terms and conditions</t>
                             </label>
                             </div>
                         </div>
@@ -112,21 +112,16 @@ return (
                         </div>
                         <div className='LoginLinesContainer'>
                             <div className='LoginLines'/>
-                            <p style={{margin: 0, paddingLeft: 8, paddingRight: 8, fontWeight: 500}}>o continuar con</p>
+                            <div className='LoginLines'/>
                             <div className='LoginLines'/>
                         </div>
                 {/* Botón de Google  */}
-                        <div className='LoginGoogleButtonContainer'>
-                            <button type="button" onClick={handleGoogleSignUp} className="btn btn-secondary" style={{width: '30%', background: 'transparent', color: 'black', border: '1px solid black', borderRadius: '15px'}}>
-                                <i className="fab fa-google" style={{paddingRight: '10px', color: 'black'}}></i>
-                                Google
-                            </button>
-                        </div>
+
                 {/* Redirect a Login */}
                         <div className='LoginRegistrateContainer'>
-                            <label>¿Ya tienes una cuenta?</label>
+                            <label>Already have an account?</label>
                             <label style={{cursor: 'pointer', color: 'blue', textDecoration: 'underline', marginLeft: 5}}
-                            onClick={handleLoginClick}> Inicia sesión</label>
+                            onClick={handleLoginClick}> Log in </label>
                         </div>
                 </form>
             </div> 
